@@ -1,0 +1,110 @@
+{
+  "CODM-KEY-JVDKQIC12R6E": {
+    "expiry": 1815137442,
+    "banned": false,
+    "hwid_reset_count": 0,
+    "hwid_reset_pending": false,
+    "time_remaining": 30420294,
+    "last_active": 1784544348,
+    "frozen_time": 0,
+    "activated_at": 1786365278,
+    "max_devices": 1,
+    "devices": [
+      "6f83bb6cf9d8b2a9"
+    ],
+    "hwid_resets": [],
+    "bonus_given": true
+  },
+  "CODM-KEY-NZ1P2IDLMK0F": {
+    "expiry": 0,
+    "banned": false,
+    "hwid_reset_count": 0,
+    "hwid_reset_pending": false,
+    "time_remaining": 31304583,
+    "last_active": 1784544348,
+    "frozen_time": 29551747,
+    "activated_at": 1785405771,
+    "max_devices": 1,
+    "devices": [],
+    "hwid_resets": {
+      "7da22cb72c17b8b6": 1
+    },
+    "bonus_given": true
+  },
+  "CODM-KEY-7OERGYAC2BTU": {
+    "expiry": 1792134807,
+    "banned": false,
+    "hwid_reset_count": 0,
+    "hwid_reset_pending": false,
+    "time_remaining": 7590459,
+    "last_active": 1784544348,
+    "frozen_time": 0,
+    "activated_at": null,
+    "max_devices": 1,
+    "devices": [
+      "fd49534c65190178"
+    ],
+    "hwid_resets": [],
+    "bonus_given": false
+  },
+  "CODM-KEY-PS0O6T3JUR8D": {
+    "expiry": 1787855751,
+    "devices": [
+      "76415cb9fe53fc0c"
+    ],
+    "banned": false,
+    "max_devices": 1,
+    "hwid_resets": [],
+    "frozen_time": 0,
+    "activated_at": 1785145650,
+    "bonus_given": true
+  },
+  "CODM-KEY-2JVZPB0NR1DI": {
+    "expiry": 2649225534,
+    "devices": [
+      "bb320eb926997d49"
+    ],
+    "banned": false,
+    "max_devices": 1,
+    "hwid_resets": [],
+    "frozen_time": 0,
+    "activated_at": 1785139205,
+    "bonus_given": true
+  },
+  "CODM-KEY-64IFLPK0WRTP": {
+    "expiry": 1787910291,
+    "devices": [
+      "9f5810817fb4feb7"
+    ],
+    "banned": false,
+    "max_devices": 1,
+    "hwid_resets": [],
+    "frozen_time": 0,
+    "activated_at": 1785147418,
+    "bonus_given": true
+  },
+  "CODM-KEY-2OJ0S1UZMW7B": {
+    "expiry": 1787219552,
+    "devices": [
+      "c0fec1a7b7bd08f2"
+    ],
+    "banned": false,
+    "max_devices": 1,
+    "hwid_resets": [],
+    "frozen_time": 0,
+    "activated_at": 1786445964,
+    "bonus_given": true
+  },
+  "CODM-KEY-90OU45F83W2L": {
+    "expiry": 1786897406,
+    "devices": [
+      "902ff0f2bc1952cd"
+    ],
+    "banned": false,
+    "max_devices": 1,
+    "hwid_resets": [],
+    "frozen_time": 0,
+    "activated_at": 1786697177,
+    "bonus_given": true
+  }
+}
